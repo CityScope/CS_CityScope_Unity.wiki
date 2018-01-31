@@ -1,36 +1,32 @@
 # Setup
 
 
-Unity
+## Unity
 
 Download Unity, clone, run
 Branches: master for Template, heatmap for Andorra
 
-Overview
+## Overview
 
-Explain effort - structure of projects, usages
-
-#Displays & Environment
+This is a arebone template project for MIT CityScope development in Unity environment. It provides all necessary components for designing a CS table that can scan, compute, share and project urban related simulations.
 
 
-## Displays
+## Displays & Environment
+
+
+### Displays
 
 Scene, Display 1 (UI) & Display 2 (3D visualization) should all be active; Display 1 will be the most important for the initial runthrough but might be inactive when play is pressed.
 
-## Environment
+### Environment
 
 Check that all textures are there (e.g. the image when there’s no webcam) and that there are no errors on running script. RenderTextures might cause issues here:
 
-Webcam texture: The texture is passed from the keystoned quad holding the live webcam stream to another quad that is used for the scanning via a RenderTexture that the Camera looking at the keystoned quad holds.
+**Webcam texture:** The texture is passed from the keystoned quad holding the live webcam stream to another quad that is used for the scanning via a RenderTexture that the Camera looking at the keystoned quad holds.
 
-Projection-mapped texture: This texture is coming from a RenderTexture assigned by a Camera looking at the 3D grid.
-
-
-
-
+**Projection-mapped texture: **This texture is coming from a RenderTexture assigned by a Camera looking at the 3D grid.
 
 # Running the Template with Static Image
-
 
 The first run-through with the image already provided is just to help orient the users with the help of the UI in Display 1:
 
@@ -39,16 +35,15 @@ The first run-through with the image already provided is just to help orient the
 We can start with the Camera view showing the image of the grid, then the Scanners view showing the scanner objects with their color assignment, then the Projection view with the output (table) image.
 
 ## Keystoning
+![](https://github.com/RELNO/CSharpScope_TemplateProject/blob/master/docs/KeystoneUI.png?raw=true)
 
 Landing on the Projection view, we can toggle the keystone mode to calibrate the projection quad. We can then test saving & loading the configuration we have, as well as switch to the camera view & keystone that object.
 
 ## Scanners 
 
 We can also click on Calibrate Scanners here to modify their size/ placement etc.
-
-
-# Webcam Calibration
-
+![](https://github.com/RELNO/CSharpScope_TemplateProject/blob/master/docs/CameraKeystone_01.png?raw=true)
+![](https://github.com/RELNO/CSharpScope_TemplateProject/blob/master/docs/CameraKeystone_02.png?raw=true)
 
 ## Using webcam input
 
