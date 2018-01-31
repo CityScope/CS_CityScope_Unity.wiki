@@ -34,6 +34,7 @@ The first run-through with the image already provided is just to help orient the
 
 We can start with the Camera view showing the image of the grid, then the Scanners view showing the scanner objects with their color assignment, then the Projection view with the output (table) image.
 
+![](https://github.com/RELNO/CSharpScope_TemplateProject/blob/master/docs/Scanning_01.png?raw=true)
 ## Keystoning
 ![](https://github.com/RELNO/CSharpScope_TemplateProject/blob/master/docs/KeystoneUI.png?raw=true)
 
@@ -54,7 +55,9 @@ Under Webcam Settings, we can choose Use Webcam, which will display extra settin
 We can then click on Calibrate Colors under Color Settings--this is the part where we might need to exit the UI view (Display 1) and start looking at the object in the Scene. To begin, though, we can look at the Scanners or Colors views & see how the colors are sorted.
 
 # Color Calibration & Objects in the Scene
-
+![](https://github.com/RELNO/CSharpScope_TemplateProject/blob/master/docs/Color3d_lines.png?raw=true)
+![](https://github.com/RELNO/CSharpScope_TemplateProject/blob/master/docs/Color3D_03.png?raw=true)
+![](https://github.com/RELNO/CSharpScope_TemplateProject/blob/master/docs/Color3d_01.png?raw=true)
 
 ## Finding objects in the Scene
 
